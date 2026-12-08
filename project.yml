@@ -1,0 +1,19 @@
+
+name: HypeZone
+options:
+  bundleIdPrefix: com.borya
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  HypeZone:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.borya.hypezone
+        PRODUCT_NAME: HYPEZONE
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
